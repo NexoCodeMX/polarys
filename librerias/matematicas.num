@@ -1,0 +1,76 @@
+# Libreria estandar: matematicas
+# Uso: 150 "matematicas.num"   (se encuentra sola en librerias/)
+# Funciones:
+#   9001 factorial(n)        25 vX 9001 5        -> 120
+#   9002 es_primo(n)         25 vX 9002 97       -> 1 (1 si, 0 no)
+#   9003 maximo(a, b)        25 vX 9003 3 9      -> 9
+#   9004 minimo(a, b)        25 vX 9004 3 9      -> 3
+#   9005 mcd(a, b)           25 vX 9005 48 36    -> 12
+#   9006 fibonacci(n)        25 vX 9006 10       -> 55
+# Los numeros 9001-9006 quedan ocupados: no los redefinas en tu programa.
+
+22 9001 v1
+17 v1 13 0
+142 "factorial de un numero negativo no existe (libreria matematicas)"
+19
+2 v2 1
+21 v3 2 v1
+5 v2 v2 v3
+19
+23 v2
+24
+
+22 9002 v1
+17 v1 13 2
+23 0
+19
+2 v2 2
+5 v3 v2 v2
+20 v3 15 v1
+7 v4 v1 v2
+17 v4 11 0
+23 0
+19
+3 v2 v2 1
+5 v3 v2 v2
+19
+23 1
+24
+
+22 9003 v1 v2
+17 v1 16 v2
+23 v1
+19
+23 v2
+24
+
+22 9004 v1 v2
+17 v1 15 v2
+23 v1
+19
+23 v2
+24
+
+22 9005 v1 v2
+39 v1 v1
+39 v2 v2
+20 v2 12 0
+7 v3 v1 v2
+2 v1 v2
+2 v2 v3
+19
+23 v1
+24
+
+22 9006 v1
+2 v2 0
+2 v3 1
+21 v4 1 v1
+3 v5 v2 v3
+2 v2 v3
+2 v3 v5
+19
+23 v2
+24
+
+0
