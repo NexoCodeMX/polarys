@@ -1,0 +1,66 @@
+# Ejemplo 22: fecha/hora (230-233), JSON (240-241) y librerias
+# estandar importadas con 150 (se encuentran solas en librerias/).
+# El mismo JSON podria venir de internet: 113 vX "https://..." y luego
+# 240 sobre ese texto; aqui se escribe y lee un archivo local para que
+# el ejemplo corra igual sin red.
+
+150 "matematicas.num"
+150 "estadistica.num"
+150 "texto.num"
+
+# Fecha y hora de ahora, legible
+231 v1
+8 "Fecha y hora: "
+1 v1
+
+# Dormir 0.1 segundos y medirlo con el reloj monotono
+233 v2
+232 0.1
+233 v3
+4 v4 v3 v2
+16 v5 v4 0.1
+8 "Dormi al menos 0.1 s: "
+1 v5
+
+# Guardar un JSON, leerlo y convertirlo a diccionario con 240
+111 "datos.json" "{\"ciudad\":\"Atlacomulco\",\"temperatura\":18.5,\"dias\":[20,22,19],\"lluvia\":false}"
+110 v6 "datos.json"
+240 v7 v6
+122 v8 v7 "ciudad"
+8 "Ciudad: "
+1 v8
+122 v9 v7 "temperatura"
+8 "Temperatura: "
+1 v9
+122 v10 v7 "dias"
+25 v11 9202 v10
+8 "Promedio de dias: "
+1 v11
+25 v12 9205 v10
+8 "Mediana de dias: "
+1 v12
+
+# Librerias: matematicas y texto
+25 v13 9001 5
+8 "Factorial de 5: "
+1 v13
+25 v14 9002 97
+8 "97 es primo: "
+1 v14
+25 v15 9101 "hola"
+8 "hola al reves: "
+1 v15
+
+# De vuelta a texto JSON con 241 (false se volvio 0 al leerlo)
+241 v16 v7
+8 "JSON de vuelta: "
+1 v16
+
+# JSON malo: error atrapable, el programa sigue
+140
+240 v17 "esto no es json"
+141 v18
+8 "JSON malo atrapado: "
+1 v18
+19
+0

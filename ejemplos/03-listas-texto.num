@@ -1,0 +1,29 @@
+# Ejemplo 3: listas, texto y entrada del usuario
+1 "Escribe tu nombre:"
+10 v1
+30 v2 "Hola, " v1
+30 v2 v2 ", tus notas son:"
+1 v2
+26 v3 0
+42 v3 8
+42 v3 10
+42 v3 6
+42 v3 9
+1 v3
+29 v4 v3
+2 v5 0
+2 v6 0
+20 v6 13 v4
+28 v7 v3 v6
+3 v5 v5 v7
+3 v6 v6 1
+19
+6 v8 v5 v4
+8 "Promedio: "
+1 v8
+17 v8 16 8
+1 "Aprobado con honores"
+18
+1 "A seguir practicando"
+19
+0
